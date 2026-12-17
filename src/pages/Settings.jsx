@@ -1,0 +1,4 @@
+import { Settings as SettingsIcon, ShieldCheck } from 'lucide-react'
+export default function Settings() {
+  return <div className="space-y-4"><div><p className="text-sm font-bold text-green-700">ADMINISTRASI</p><h2 className="text-3xl font-black mt-1">Pengaturan</h2><p className="text-slate-500">Cabang dan pengguna kasir</p></div><div className="bg-white border rounded-2xl p-6"><SettingsIcon className="text-green-700"/><h3 className="font-bold mt-3">Konfigurasi 3 cabang & 9 kasir</h3><p className="text-sm text-slate-500 mt-2">Pengaturan akun harus dibuat lewat Supabase Auth dan tabel azzura_profiles. Jangan menyimpan password kasir di tabel biasa.</p><div className="mt-4 flex gap-2 text-sm text-green-800 bg-green-50 p-3 rounded-xl"><ShieldCheck size={18}/>Akses cabang sebaiknya dibatasi dengan RLS di database, bukan hanya menu aplikasi.</div></div></div>
+}
